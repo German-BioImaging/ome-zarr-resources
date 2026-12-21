@@ -1,23 +1,23 @@
-generated_at: '2026-12-07T05:08:28.608033Z'
-pool_count: 984
-tagged_count: 75
+generated_at: '2026-12-21T05:07:26.028204Z'
+pool_count: 1046
+tagged_count: 81
 packages:
 - repo: ome/bioformats
-  stars: 437
+  stars: 438
   tags: []
   languages:
   - Java
   - PostScript
   section: Zarr readers & writers
 - repo: ome/ome-zarr-py
-  stars: 263
+  stars: 264
   tags:
   - ome-zarr
   languages:
   - Python
   section: Zarr readers & writers
 - repo: ome-zarr-py/ome-zarr-py
-  stars: 263
+  stars: 264
   tags:
   - ome-zarr
   languages:
@@ -39,14 +39,14 @@ packages:
   - Python
   section: Integrative workflows
 - repo: glencoesoftware/bioformats2raw
-  stars: 116
+  stars: 115
   tags:
   - ome-zarr-converter
   languages:
   - Java
   section: Zarr converters
 - repo: fideus-labs/ngff-zarr
-  stars: 75
+  stars: 77
   tags:
   - ome-zarr-converter
   - ome-zarr
@@ -83,21 +83,21 @@ packages:
   languages:
   - Python
   section: Zarr readers & writers
+- repo: pymmcore-plus/pymmcore-plus
+  stars: 57
+  tags:
+  - ome-zarr
+  languages:
+  - Python
+  section: Discovered (OME-Zarr commits)
 - repo: ome/napari-ome-zarr
   stars: 56
   tags: []
   languages:
   - Python
   section: Zarr viewers
-- repo: pymmcore-plus/pymmcore-plus
-  stars: 56
-  tags:
-  - ome-zarr
-  languages:
-  - Python
-  section: Discovered (OME-Zarr commits)
 - repo: biovisioncenter/ngio
-  stars: 54
+  stars: 55
   tags:
   - ome-zarr
   languages:
@@ -117,6 +117,14 @@ packages:
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
+- repo: euro-bioimaging/eubi-bridge
+  stars: 35
+  tags:
+  - ome-zarr-converter
+  - ome-zarr
+  languages:
+  - Python
+  section: Zarr converters
 - repo: insightsoftwareconsortium/omezarropenscivisdatasets
   stars: 35
   tags:
@@ -124,14 +132,6 @@ packages:
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
-- repo: euro-bioimaging/eubi-bridge
-  stars: 34
-  tags:
-  - ome-zarr-converter
-  - ome-zarr
-  languages:
-  - Python
-  section: Zarr converters
 - repo: janeliascicomp/fileglancer
   stars: 34
   tags:
@@ -194,14 +194,14 @@ packages:
   - Python
   section: Discovered (OME-Zarr commits)
 - repo: ndvis/octant
-  stars: 26
+  stars: 27
   tags:
   - ome-zarr
   languages:
   - Rust
   section: Discovered (OME-Zarr commits)
 - repo: lazarusa/octant
-  stars: 26
+  stars: 27
   tags:
   - ome-zarr
   languages:
@@ -225,7 +225,7 @@ packages:
   stars: 22
   tags: []
   languages:
-  - JavaScript
+  - Python
   section: Other tools (to curate)
 - repo: ome/omero-cli-zarr
   stars: 22
@@ -271,6 +271,13 @@ packages:
   languages:
   - Java
   section: Zarr viewers
+- repo: ome/ome-ngff-validator
+  stars: 14
+  tags:
+  - ome-zarr
+  languages:
+  - JavaScript
+  section: Zarr validation
 - repo: pymmcore-plus/ome-writers
   stars: 13
   tags:
@@ -278,13 +285,6 @@ packages:
   languages:
   - Python
   section: Zarr readers & writers
-- repo: ome/ome-ngff-validator
-  stars: 13
-  tags:
-  - ome-zarr
-  languages:
-  - JavaScript
-  section: Zarr validation
 - repo: khanlab/zarrnii
   stars: 13
   tags:
@@ -402,6 +402,12 @@ packages:
   languages:
   - Rust
   section: Zarr converters
+- repo: ome/ngff-rfc8-revisions
+  stars: 5
+  tags: []
+  languages:
+  - JavaScript
+  section: Discovered (OME-Zarr commits)
 - repo: craigmyles/raw2features
   stars: 5
   tags:
@@ -417,11 +423,13 @@ packages:
   languages:
   - Python
   section: Other tools (to curate)
-- repo: ome/ngff-rfc8-revisions
+- repo: embl-mif/nf-modules
   stars: 4
-  tags: []
+  tags:
+  - ome-zarr
   languages:
-  - JavaScript
+  - Python
+  - Nextflow
   section: Discovered (OME-Zarr commits)
 - repo: german-bioimaging/oztest
   stars: 4
@@ -482,6 +490,21 @@ packages:
   languages:
   - Python
   section: Depend on OME-Zarr Py
+- repo: turku-bioimaging/ome-zarr-io
+  stars: 1
+  tags:
+  - ome-zarr
+  languages:
+  - Python
+  section: Discovered (OME-Zarr commits)
+- repo: bugraoezdemir/micro-glancer
+  stars: 1
+  tags:
+  - ome-zarr
+  languages:
+  - Rust
+  - Python
+  section: Discovered (OME-Zarr commits)
 - repo: davidackerman/coresample
   stars: 1
   tags:
@@ -538,6 +561,42 @@ packages:
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
+- repo: exprofi/alex-kuu-bioimage-agent
+  stars: 0
+  tags:
+  - ome-zarr
+  languages:
+  - Python
+  - JavaScript
+  section: Discovered (OME-Zarr commits)
+- repo: vinayakgarg20/will-it-tile
+  stars: 0
+  tags:
+  - ome-zarr
+  languages:
+  - JavaScript
+  section: Discovered (OME-Zarr commits)
+- repo: mevlanayalcin/vesuvius-windsync
+  stars: 0
+  tags:
+  - ome-zarr
+  languages:
+  - Python
+  section: Discovered (OME-Zarr commits)
+- repo: myunghyunj/nd2wsi-viewer
+  stars: 0
+  tags:
+  - ome-zarr
+  languages:
+  - Python
+  section: Discovered (OME-Zarr commits)
+- repo: qmandev/organoid-pilot
+  stars: 0
+  tags:
+  - ome-zarr
+  languages:
+  - Python
+  section: Discovered (OME-Zarr commits)
 - repo: prabal-rje/vesuvius-ct-synth
   stars: 0
   tags:
@@ -567,20 +626,6 @@ packages:
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
-- repo: turku-bioimaging/ome-zarr-io
-  stars: 0
-  tags:
-  - ome-zarr
-  languages:
-  - Python
-  section: Discovered (OME-Zarr commits)
-- repo: myunghyunj/nd2wsi-viewer
-  stars: 0
-  tags:
-  - ome-zarr
-  languages:
-  - Python
-  section: Discovered (OME-Zarr commits)
 - repo: fractal-analytics-platform/fractal-nd2-converters
   stars: 0
   tags:
@@ -598,94 +643,94 @@ packages:
   - Python
   section: Discovered (OME-Zarr commits)
 - repo: napari/napari
-  stars: 2824
+  stars: 2836
   tags: []
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
 - repo: galaxyproject/galaxy
-  stars: 1914
+  stars: 1919
   tags: []
   languages:
   - Python
   - JavaScript
   section: Discovered (OME-Zarr commits)
 - repo: awslabs/open-data-registry
-  stars: 1847
+  stars: 1848
   tags: []
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
 - repo: google/neuroglancer
-  stars: 1592
+  stars: 1601
   tags: []
   languages:
   - JavaScript
   section: Zarr viewers
 - repo: qupath/qupath
-  stars: 1485
+  stars: 1492
   tags: []
   languages:
   - Java
   section: Zarr viewers
 - repo: open-edge-platform/geti
-  stars: 1387
+  stars: 1395
   tags: []
   languages:
   - Python
   - JavaScript
   section: Discovered (OME-Zarr commits)
 - repo: visgl/loaders.gl
-  stars: 863
+  stars: 866
   tags: []
   languages:
   - JavaScript
   section: Discovered (OME-Zarr commits)
 - repo: rust-lang/crates.io-index
-  stars: 764
+  stars: 766
   tags: []
   languages:
   - Tcl
   section: Discovered (OME-Zarr commits)
 - repo: mahmoodlab/trident
-  stars: 668
+  stars: 676
   tags: []
   languages:
   - Python
   section: Other tools (to curate)
 - repo: insightsoftwareconsortium/itkwidgets
-  stars: 624
+  stars: 622
   tags: []
   languages:
   - Python
   section: Zarr viewers
 - repo: niivue/niivue
-  stars: 507
+  stars: 511
   tags: []
   languages:
   - JavaScript
   section: Discovered (OME-Zarr commits)
 - repo: aristoteleo/pantheonos
-  stars: 498
+  stars: 500
   tags: []
   languages:
   - Python
   - Go
   section: Discovered (OME-Zarr commits)
 - repo: davidjurgens/potato
-  stars: 451
+  stars: 458
   tags: []
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
 - repo: ilastik/ilastik
-  stars: 422
+  stars: 424
   tags: []
   languages:
   - Python
   section: Integrative workflows
 - repo: scverse/spatialdata
-  stars: 412
+  stars: 414
   tags: []
   languages:
   - Python
@@ -703,13 +748,13 @@ packages:
   - JavaScript
   section: Zarr viewers
 - repo: rendeirolab/lazyslide
-  stars: 333
+  stars: 342
   tags: []
   languages:
   - Python
   section: Depend on OME-Zarr Py
 - repo: micro-manager/micro-manager
-  stars: 329
+  stars: 332
   tags: []
   languages:
   - Java
@@ -721,7 +766,7 @@ packages:
   - Python
   section: Depend on OME-Zarr Py
 - repo: prism-oncology/sopa
-  stars: 299
+  stars: 300
   tags: []
   languages:
   - Python
@@ -746,7 +791,7 @@ packages:
   - Jupyter Notebook
   section: Discovered (OME-Zarr commits)
 - repo: royerlab/ultrack
-  stars: 215
+  stars: 216
   tags: []
   languages:
   - Python
@@ -770,7 +815,7 @@ packages:
   - JavaScript
   section: Zarr viewers
 - repo: brainglobe/brainglobe-atlasapi
-  stars: 191
+  stars: 193
   tags: []
   languages:
   - Python
@@ -794,6 +839,12 @@ packages:
   languages:
   - Python
   section: Depend on OME-Zarr Py
+- repo: kreshuklab/panseg
+  stars: 141
+  tags: []
+  languages:
+  - Python
+  section: Discovered (OME-Zarr commits)
 - repo: bioio-devs/bioio
   stars: 135
   tags: []
@@ -801,19 +852,19 @@ packages:
   - Python
   section: Zarr readers & writers
 - repo: imagingdatacommons/dicom-microscopy-viewer
-  stars: 131
+  stars: 132
   tags: []
   languages:
   - JavaScript
   section: Discovered (OME-Zarr commits)
 - repo: mannlabs/scportrait
-  stars: 117
+  stars: 118
   tags: []
   languages:
   - Python
   section: Depend on OME-Zarr Py
 - repo: labsyspharm/scimap
-  stars: 116
+  stars: 117
   tags: []
   languages:
   - Python
@@ -824,26 +875,26 @@ packages:
   languages:
   - Python
   section: Depend on OME-Zarr Py
-- repo: allen-cell-animated/vole-core
-  stars: 108
-  tags: []
-  languages:
-  - JavaScript
-  section: Zarr viewers
 - repo: mehta-lab/viscy
-  stars: 108
+  stars: 110
   tags: []
   languages:
   - Jupyter Notebook
   - Python
   section: Other tools (to curate)
 - repo: biohub/viscy
-  stars: 108
+  stars: 110
   tags: []
   languages:
   - Jupyter Notebook
   - Python
   section: Discovered (OME-Zarr commits)
+- repo: allen-cell-animated/vole-core
+  stars: 108
+  tags: []
+  languages:
+  - JavaScript
+  section: Zarr viewers
 - repo: axelalmet/flowsig
   stars: 93
   tags: []
@@ -863,6 +914,12 @@ packages:
   - Astro
   - JavaScript
   section: Discovered (OME-Zarr commits)
+- repo: broadinstitute/celldega
+  stars: 88
+  tags: []
+  languages:
+  - Jupyter Notebook
+  section: Discovered (OME-Zarr commits)
 - repo: sagar87/spatialproteomics
   stars: 87
   tags: []
@@ -875,12 +932,6 @@ packages:
   languages:
   - Java
   section: Integrative workflows
-- repo: broadinstitute/celldega
-  stars: 85
-  tags: []
-  languages:
-  - Jupyter Notebook
-  section: Discovered (OME-Zarr commits)
 - repo: tlambert03/nd2
   stars: 82
   tags: []
@@ -894,7 +945,7 @@ packages:
   - Rust
   section: Zarr viewers
 - repo: xqlsystems/duckdb-zarr
-  stars: 72
+  stars: 73
   tags: []
   languages:
   - Rust
@@ -912,21 +963,27 @@ packages:
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
+- repo: radicalimaging/static-dicomweb
+  stars: 66
+  tags: []
+  languages:
+  - JavaScript
+  section: Discovered (OME-Zarr commits)
+- repo: neubias/training-resources
+  stars: 66
+  tags: []
+  languages:
+  - JavaScript
+  - Python
+  section: Discovered (OME-Zarr commits)
 - repo: morphonets/snt
   stars: 65
   tags: []
   languages:
   - Java
   section: Discovered (OME-Zarr commits)
-- repo: neubias/training-resources
-  stars: 65
-  tags: []
-  languages:
-  - JavaScript
-  - Python
-  section: Discovered (OME-Zarr commits)
 - repo: neurodesk/webapps
-  stars: 59
+  stars: 60
   tags: []
   languages:
   - JavaScript
@@ -950,7 +1007,7 @@ packages:
   - C++
   section: Discovered (OME-Zarr commits)
 - repo: posit-dev/py-shinywidgets
-  stars: 55
+  stars: 57
   tags: []
   languages:
   - Python
@@ -967,6 +1024,17 @@ packages:
   languages:
   - Jupyter Notebook
   section: Depend on OME-Zarr Py
+- repo: epfl-center-for-imaging/awesome-scientific-image-analysis
+  stars: 51
+  tags: []
+  languages: []
+  section: Discovered (OME-Zarr commits)
+- repo: aicell-lab/imagej.js
+  stars: 51
+  tags: []
+  languages:
+  - JavaScript
+  section: Discovered (OME-Zarr commits)
 - repo: mesospim/mesospim-control
   stars: 50
   tags: []
@@ -985,28 +1053,29 @@ packages:
   languages:
   - Python
   section: Depend on OME-Zarr Py
-- repo: epfl-center-for-imaging/awesome-scientific-image-analysis
-  stars: 50
-  tags: []
-  languages: []
-  section: Discovered (OME-Zarr commits)
 - repo: zarr-developers/pydantic-zarr
   stars: 49
   tags: []
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
-- repo: aicell-lab/imagej.js
-  stars: 49
-  tags: []
-  languages:
-  - JavaScript
-  section: Discovered (OME-Zarr commits)
 - repo: mictott/spatialscape
   stars: 48
   tags: []
   languages:
   - Python
+  - JavaScript
+  section: Discovered (OME-Zarr commits)
+- repo: purejsimage/purejsimage
+  stars: 47
+  tags: []
+  languages:
+  - JavaScript
+  section: Discovered (OME-Zarr commits)
+- repo: a-r-d/purejsimage
+  stars: 47
+  tags: []
+  languages:
   - JavaScript
   section: Discovered (OME-Zarr commits)
 - repo: mobie/mobie-viewer-fiji
@@ -1019,8 +1088,8 @@ packages:
   stars: 45
   tags: []
   languages:
-  - Jupyter Notebook
   - JavaScript
+  - Python
   section: Depend on OME-Zarr Py
 - repo: jvzonlab/organoidtracker
   stars: 45
@@ -1034,12 +1103,6 @@ packages:
   languages:
   - Python
   section: Depend on OME-Zarr Py
-- repo: a-r-d/purejsimage
-  stars: 43
-  tags: []
-  languages:
-  - JavaScript
-  section: Discovered (OME-Zarr commits)
 - repo: live-image-tracking-tools/geff
   stars: 42
   tags: []
@@ -1052,26 +1115,38 @@ packages:
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
-- repo: glencoesoftware/ngff-converter
-  stars: 40
+- repo: thedeanlab/navigate
+  stars: 41
   tags: []
   languages:
-  - Java
-  section: Zarr converters (with a UI)
+  - Python
+  section: Discovered (OME-Zarr commits)
 - repo: microscope-cockpit/cockpit
   stars: 40
   tags: []
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
-- repo: thedeanlab/navigate
-  stars: 40
+- repo: glencoesoftware/ngff-converter
+  stars: 39
+  tags: []
+  languages:
+  - Java
+  section: Zarr converters (with a UI)
+- repo: niivue/mono
+  stars: 38
+  tags: []
+  languages:
+  - JavaScript
+  section: Discovered (OME-Zarr commits)
+- repo: contactengineering/surfacetopography
+  stars: 38
   tags: []
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
-- repo: contactengineering/surfacetopography
-  stars: 38
+- repo: cheeseman-lab/brieflow
+  stars: 37
   tags: []
   languages:
   - Python
@@ -1082,12 +1157,6 @@ packages:
   languages:
   - Python
   section: Depend on OME-Zarr Py
-- repo: cheeseman-lab/brieflow
-  stars: 36
-  tags: []
-  languages:
-  - Python
-  section: Discovered (OME-Zarr commits)
 - repo: craigmyles/surgen-dataset
   stars: 36
   tags: []
@@ -1142,31 +1211,31 @@ packages:
   languages:
   - Java
   section: Discovered (OME-Zarr commits)
+- repo: janeliascicomp/bigstitcher-spark
+  stars: 34
+  tags: []
+  languages:
+  - Java
+  section: Discovered (OME-Zarr commits)
 - repo: royerlab/dexp
   stars: 33
   tags: []
   languages:
   - Python
   section: Depend on OME-Zarr Py
-- repo: niivue/mono
-  stars: 33
-  tags: []
-  languages:
-  - JavaScript
-  section: Discovered (OME-Zarr commits)
-- repo: janeliascicomp/bigstitcher-spark
-  stars: 33
-  tags: []
-  languages:
-  - Java
-  section: Discovered (OME-Zarr commits)
 - repo: polusai/nyxus
-  stars: 31
+  stars: 32
   tags: []
   languages:
   - C++
   - Python
   section: Integrative workflows
+- repo: keller-mark/pluot
+  stars: 32
+  tags: []
+  languages:
+  - Rust
+  section: Discovered (OME-Zarr commits)
 - repo: neurodata/brainlit
   stars: 31
   tags: []
@@ -1179,33 +1248,9 @@ packages:
   languages:
   - Python
   section: Discovered (OME-Zarr commits)
-- repo: keller-mark/pluot
-  stars: 31
-  tags: []
-  languages:
-  - Rust
-  section: Discovered (OME-Zarr commits)
-- repo: tomography/tomocupy
-  stars: 30
-  tags: []
-  languages:
-  - Python
-  section: Discovered (OME-Zarr commits)
-- repo: hms-dbmi-cellenics/ui
-  stars: 30
-  tags: []
-  languages:
-  - JavaScript
-  section: Discovered (OME-Zarr commits)
 - repo: m4i-imaging-mass-spectrometry/thyra
-  stars: 29
+  stars: 30
   tags: []
   languages:
   - Python
   section: Other tools (to curate)
-- repo: nl-bioimaging/biomero
-  stars: 29
-  tags: []
-  languages:
-  - Python
-  section: Discovered (OME-Zarr commits)
