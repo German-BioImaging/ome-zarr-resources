@@ -1,4 +1,4 @@
-generated_at: '2026-12-24T06:19:29.047899Z'
+generated_at: '2026-12-25T06:19:12.103088Z'
 packages:
 - languages: [Java, PostScript]
   last_commit:
@@ -45,7 +45,7 @@ packages:
     created_at: '2020-05-06T09:40:59Z'
     default_branch: master
     description: Implementation of next-generation file format (NGFF) specifications for storing bioimaging data in the cloud.
-    open_issues: 90
+    open_issues: 91
     size: 2601
     stargazers_count: 264
     topics: [ngff, ome, ome-zarr, zarr]
@@ -55,7 +55,7 @@ packages:
   tags: [ome-zarr]
   user: ome
   weekly_commits_52w_oldest_first: [0, 4, 4, 1, 58, 24, 10, 54, 3, 15, 29, 10, 10, 11, 20, 1, 6, 5, 14, 23, 9, 24, 8, 11, 2, 19, 18, 2, 0, 15, 23, 33, 9, 12, 6, 9, 14, 16, 30, 19, 3, 2, 1, 10, 0, 15, 0, 2, 1, 2, 1, 0]
-  workflow_run_status: SUCCESS
+  workflow_run_status: FAILURE
 - languages: [Python]
   last_commit:
     author: jo-mueller
@@ -73,7 +73,7 @@ packages:
     created_at: '2020-05-06T09:40:59Z'
     default_branch: master
     description: Implementation of next-generation file format (NGFF) specifications for storing bioimaging data in the cloud.
-    open_issues: 90
+    open_issues: 91
     size: 2601
     stargazers_count: 264
     topics: [ngff, ome, ome-zarr, zarr]
@@ -83,7 +83,7 @@ packages:
   tags: [ome-zarr]
   user: ome-zarr-py
   weekly_commits_52w_oldest_first: [0, 4, 4, 1, 58, 24, 10, 54, 3, 15, 29, 10, 10, 11, 20, 1, 6, 5, 14, 23, 9, 24, 8, 11, 2, 19, 18, 2, 0, 15, 23, 33, 9, 12, 6, 9, 14, 16, 30, 19, 3, 2, 1, 10, 0, 15, 0, 2, 1, 2, 1, 0]
-  workflow_run_status: SUCCESS
+  workflow_run_status: FAILURE
 - languages: [Python]
   last_commit:
     author: joshmoore
@@ -185,11 +185,11 @@ packages:
     created_at: '2022-09-27T00:37:16Z'
     default_branch: main
     description: A lean and kind Open Microscopy Environment (OME) Next Generation File Format (NGFF) Zarr implementation.
-    open_issues: 26
+    open_issues: 28
     size: 22136
-    stargazers_count: 77
+    stargazers_count: 79
     topics: [dask, imaging, medical, microscopy, ome-zarr, ome-zarr-converter, python]
-    updated_at: '2026-12-18T10:12:49Z'
+    updated_at: '2026-12-25T00:37:50Z'
   section: Zarr readers & writers
   stars: 77
   tags: [ome-zarr-converter, ome-zarr]
@@ -362,6 +362,7 @@ packages:
   stars: 56
   tags: []
   user: ome
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 2, 6, 1, 0, 1, 1, 0, 0, 4, 0, 2, 1, 2, 0, 6, 9, 6, 0, 0, 0, 3, 4, 2, 8, 8, 6, 12, 35, 18, 10, 3, 0, 0, 0, 0, 8, 5, 0, 0, 0, 0, 0]
   workflow_run_status: FAILURE
 - languages: [Python]
   last_commit:
@@ -557,6 +558,7 @@ packages:
   stars: 32
   tags: [ome-zarr-converter, ome-zarr]
   user: euro-bioimaging
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
   workflow_run_status: NO_WORKFLOWS
 - languages: [Python]
   last_commit:
@@ -724,14 +726,15 @@ packages:
   stars: 29
   tags: [ome-zarr-converter, ome-zarr]
   user: fractal-analytics-platform
+  weekly_commits_52w_oldest_first: [0, 0, 7, 16, 2, 3, 0, 55, 45, 0, 24, 38, 9, 2, 2, 1, 3, 0, 1, 0, 0, 1, 0, 0, 0, 21, 1, 4, 7, 0, 0, 0, 0, 7, 3, 1, 0, 0, 0, 1, 0, 0, 0, 9, 1, 1, 0, 0, 1, 0, 0, 0]
   workflow_run_status: FAILURE
 - languages: [Rust]
   last_commit:
     author: lazarusA
-    date: '2026-12-23'
-    sha: a7fbebc6ddc8440b87ffadd5ad2aeb7674c81822
-    status: FAILURE
-    url: https://github.com/ndvis/octant/commit/a7fbebc6ddc8440b87ffadd5ad2aeb7674c81822
+    date: '2026-12-24'
+    sha: 58f888f114d342fd9ee0d7ef4054d09bac8f95cd
+    status: SUCCESS
+    url: https://github.com/ndvis/octant/commit/58f888f114d342fd9ee0d7ef4054d09bac8f95cd
   last_release:
     date: '2026-12-01'
     tag_name: v0.6.0
@@ -743,7 +746,7 @@ packages:
     default_branch: main
     description: "An interactive viewer for N-dimensional datasets, stored locally or in cloud object storage. Built in Rust with GPU rendering, available on desktop and in the browser. \U0001F980"
     open_issues: 9
-    size: 13887
+    size: 14012
     stargazers_count: 27
     topics: [copc, geotiff, graphics, grib2, hdf5, healpix, icechunk, las, laz, lidar, lidar-point-cloud, multiscales, netcdf, ome-zarr, omero, overviews, pyramid, visualization, wgpu, zarr]
     updated_at: '2026-12-11T23:27:56Z'
@@ -751,15 +754,15 @@ packages:
   stars: 27
   tags: [ome-zarr]
   user: ndvis
-  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 95, 89, 24, 20, 5, 12, 8, 4, 11, 16, 18, 20, 14, 14, 18, 7, 51, 24, 15, 16, 12]
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 95, 89, 24, 20, 5, 12, 8, 4, 11, 16, 18, 20, 14, 14, 18, 7, 51, 24, 15, 16, 14]
   workflow_run_status: FAILURE
 - languages: [Rust]
   last_commit:
     author: lazarusA
-    date: '2026-12-23'
-    sha: a7fbebc6ddc8440b87ffadd5ad2aeb7674c81822
-    status: FAILURE
-    url: https://github.com/ndvis/octant/commit/a7fbebc6ddc8440b87ffadd5ad2aeb7674c81822
+    date: '2026-12-24'
+    sha: 58f888f114d342fd9ee0d7ef4054d09bac8f95cd
+    status: SUCCESS
+    url: https://github.com/ndvis/octant/commit/58f888f114d342fd9ee0d7ef4054d09bac8f95cd
   last_release:
     date: '2026-12-01'
     tag_name: v0.6.0
@@ -771,7 +774,7 @@ packages:
     default_branch: main
     description: "An interactive viewer for N-dimensional datasets, stored locally or in cloud object storage. Built in Rust with GPU rendering, available on desktop and in the browser. \U0001F980"
     open_issues: 9
-    size: 13887
+    size: 14012
     stargazers_count: 27
     topics: [copc, geotiff, graphics, grib2, hdf5, healpix, icechunk, las, laz, lidar, lidar-point-cloud, multiscales, netcdf, ome-zarr, omero, overviews, pyramid, visualization, wgpu, zarr]
     updated_at: '2026-12-11T23:27:56Z'
@@ -779,7 +782,7 @@ packages:
   stars: 27
   tags: [ome-zarr]
   user: lazarusa
-  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 95, 89, 24, 20, 5, 12, 8, 4, 11, 16, 18, 20, 14, 14, 18, 7, 51, 24, 15, 16, 12]
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 95, 89, 24, 20, 5, 12, 8, 4, 11, 16, 18, 20, 14, 14, 18, 7, 51, 24, 15, 16, 14]
   workflow_run_status: FAILURE
 - languages: [Python]
   last_commit:
@@ -963,7 +966,7 @@ packages:
     default_branch: main
     description: 'KonfAI: the declarative engine for medical-imaging AI. Train from one YAML, inspect with Scout, benchmark on FidOpt, ship to 3D Slicer, agents and the browser.'
     open_issues: 2
-    size: 35854
+    size: 37316
     stargazers_count: 18
     topics: [3d-slicer, deep-learning, image-registration, image-synthesis, mcp, medical-imaging, ome-zarr, pytorch, reproducibility, segmentation]
     updated_at: '2026-11-18T17:28:53Z'
@@ -1089,10 +1092,10 @@ packages:
   languages: [Python]
   last_commit:
     author: akhanf
-    date: '2026-12-23'
-    sha: fc5916d532677a595a024a9b3fb25f377d5a03c0
+    date: '2026-12-24'
+    sha: cf12c85cc96d82fd6225e51b507611efa4b76e56
     status: SUCCESS
-    url: https://github.com/khanlab/zarrnii/commit/fc5916d532677a595a024a9b3fb25f377d5a03c0
+    url: https://github.com/khanlab/zarrnii/commit/cf12c85cc96d82fd6225e51b507611efa4b76e56
   last_release:
     date: '2026-12-23'
     tag_name: v0.23.0
@@ -1103,8 +1106,8 @@ packages:
     created_at: '2024-02-20T15:04:30Z'
     default_branch: main
     description: Package for working with OME-Zarr and NIFTI images in a unified manner, with a focus on spatial transformations
-    open_issues: 20
-    size: 38588
+    open_issues: 23
+    size: 38709
     stargazers_count: 13
     topics: [lightsheet-microscopy, mri, nifti, ome-zarr, spim, transformations, zarr]
     updated_at: '2026-11-16T13:58:19Z'
@@ -1112,7 +1115,7 @@ packages:
   stars: 13
   tags: [ome-zarr]
   user: khanlab
-  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 5, 13, 0, 8, 13, 1, 0, 3, 0, 0, 2, 19, 24, 24, 7, 9, 20, 0, 0, 0, 0, 0, 4, 7, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 5, 0, 9, 1, 0, 0, 1, 0, 2]
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 5, 13, 0, 8, 13, 1, 0, 3, 0, 0, 2, 19, 24, 24, 7, 9, 20, 0, 0, 0, 0, 0, 4, 7, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 5, 0, 9, 1, 0, 0, 1, 0, 4]
   workflow_run_status: SUCCESS
 - languages: [C++]
   last_commit:
@@ -1268,8 +1271,8 @@ packages:
     created_at: '2025-05-22T12:44:28Z'
     default_branch: main
     description: null
-    open_issues: 4
-    size: 36941
+    open_issues: 5
+    size: 37323
     stargazers_count: 8
     topics: [bioimaging, microscopy, napari, ngff, ome-zarr]
     updated_at: '2026-12-11T09:35:25Z'
@@ -1324,8 +1327,8 @@ packages:
     created_at: '2025-05-22T12:44:28Z'
     default_branch: main
     description: null
-    open_issues: 4
-    size: 36941
+    open_issues: 5
+    size: 37323
     stargazers_count: 8
     topics: [bioimaging, microscopy, napari, ngff, ome-zarr]
     updated_at: '2026-12-11T09:35:25Z'
@@ -1352,8 +1355,8 @@ packages:
     created_at: '2025-05-22T12:44:28Z'
     default_branch: main
     description: null
-    open_issues: 4
-    size: 36941
+    open_issues: 5
+    size: 37323
     stargazers_count: 8
     topics: [bioimaging, microscopy, napari, ngff, ome-zarr]
     updated_at: '2026-12-11T09:35:25Z'
@@ -2292,10 +2295,14 @@ packages:
 - languages: [Python]
   last_commit:
     author: AtomCrtr
-    date: '2026-12-23'
-    sha: aa9b364d7df0b5bfb88dc4cb86d46c1238bd13b7
+    date: '2026-12-24'
+    sha: 983671525ab3009fbd0582d0f000aea702dc6e51
     status: SUCCESS
-    url: https://github.com/AtomCrtr/vesuvius-data-explorer-atom/commit/aa9b364d7df0b5bfb88dc4cb86d46c1238bd13b7
+    url: https://github.com/AtomCrtr/vesuvius-data-explorer-atom/commit/983671525ab3009fbd0582d0f000aea702dc6e51
+  last_release:
+    date: '2026-12-24'
+    tag_name: v0.2.1
+    url: https://github.com/AtomCrtr/vesuvius-data-explorer-atom/releases/tag/v0.2.1
   name: vesuvius-data-explorer-atom
   repo: atomcrtr/vesuvius-data-explorer-atom
   repo_info:
@@ -2303,7 +2310,7 @@ packages:
     default_branch: main
     description: 'Independent Vesuvius Challenge participant project: explore Herculaneum CT scans and check papyrus surface alignment with napari, OME-Zarr, Python and Rust.'
     open_issues: 0
-    size: 11707
+    size: 11723
     stargazers_count: 0
     topics: [herculaneum, napari, napari-plugin, ome-zarr, papyri, python, rust, scientific-visualization, tomography, vesuvius-challenge, virtual-unwrapping]
     updated_at: '2026-11-21T17:03:42Z'
@@ -2311,7 +2318,7 @@ packages:
   stars: 0
   tags: [ome-zarr]
   user: atomcrtr
-  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 93, 27, 0, 10, 54, 20]
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 93, 27, 0, 10, 54, 27]
   workflow_run_status: SUCCESS
 - languages: [Python]
   last_commit:
@@ -2423,11 +2430,11 @@ packages:
   workflow_run_status: FAILURE
 - languages: [Python, JavaScript]
   last_commit:
-    author: dannon
-    date: '2026-12-23'
-    sha: 2d740ef77460275836ab49fc195f75abe8e8d23a
+    author: nsoranzo
+    date: '2026-12-24'
+    sha: b5bcd247385993df392e2876add5cdc72f22dbe2
     status: SUCCESS
-    url: https://github.com/galaxyproject/galaxy/commit/2d740ef77460275836ab49fc195f75abe8e8d23a
+    url: https://github.com/galaxyproject/galaxy/commit/b5bcd247385993df392e2876add5cdc72f22dbe2
   last_release:
     date: '2026-10-25'
     tag_name: v26.1.2
@@ -2438,17 +2445,17 @@ packages:
     created_at: '2015-02-23T14:18:06Z'
     default_branch: dev
     description: Data intensive science for everyone.
-    open_issues: 2804
-    size: 786685
-    stargazers_count: 1920
+    open_issues: 2809
+    size: 786597
+    stargazers_count: 1921
     topics: [bioinformatics, dna, genomics, hacktoberfest, ngs, pipeline, science, sequencing, usegalaxy, workflow, workflow-engine]
-    updated_at: '2026-12-23T04:49:42Z'
+    updated_at: '2026-12-24T20:53:18Z'
   section: Discovered (OME-Zarr commits)
   stars: 1919
   tags: []
   user: galaxyproject
-  weekly_commits_52w_oldest_first: [60, 77, 141, 253, 218, 269, 328, 158, 267, 217, 316, 263, 291, 193, 195, 232, 223, 218, 204, 199, 296, 173, 194, 224, 256, 50, 100, 198, 231, 172, 194, 104, 101, 134, 163, 294, 246, 378, 654, 725, 805, 984, 1233, 730, 903, 518, 464, 656, 359, 584, 219, 26]
-  workflow_run_status: SUCCESS
+  weekly_commits_52w_oldest_first: [60, 77, 141, 253, 218, 269, 328, 158, 267, 217, 316, 263, 291, 193, 195, 232, 223, 218, 204, 199, 296, 173, 194, 224, 256, 50, 100, 198, 231, 172, 194, 104, 101, 134, 163, 294, 246, 378, 654, 725, 805, 984, 1233, 730, 903, 518, 464, 656, 359, 584, 219, 28]
+  workflow_run_status: FAILURE
 - languages: [Python]
   last_commit:
     author: berylrab
@@ -2462,11 +2469,11 @@ packages:
     created_at: '2017-08-07T21:49:09Z'
     default_branch: main
     description: A registry of publicly available datasets on AWS
-    open_issues: 171
+    open_issues: 173
     size: 13546
     stargazers_count: 1850
     topics: []
-    updated_at: '2026-12-24T02:30:35Z'
+    updated_at: '2026-12-25T05:23:26Z'
   section: Discovered (OME-Zarr commits)
   stars: 1848
   tags: []
@@ -2488,9 +2495,9 @@ packages:
     description: WebGL-based viewer for volumetric data
     open_issues: 260
     size: 17424
-    stargazers_count: 1602
+    stargazers_count: 1603
     topics: []
-    updated_at: '2026-12-22T18:18:21Z'
+    updated_at: '2026-12-24T08:39:09Z'
   section: Zarr viewers
   stars: 1601
   tags: []
@@ -2516,9 +2523,9 @@ packages:
     description: QuPath - Open-source bioimage analysis for research
     open_issues: 39
     size: 96231
-    stargazers_count: 1492
+    stargazers_count: 1493
     topics: [bioimage-analysis, bioimage-informatics, cell-analysis, cell-segmentation, computational-pathology, digital-pathology, groovy, histology, image-processing, imagej, javafx, machine-learning, opencv, pathology, tissue-microarray-analysis, whole-slide-imaging]
-    updated_at: '2026-12-16T01:45:01Z'
+    updated_at: '2026-12-24T15:54:23Z'
   section: Zarr viewers
   stars: 1492
   tags: []
@@ -2542,11 +2549,11 @@ packages:
     created_at: '2018-10-26T14:02:29Z'
     default_branch: develop
     description: "Build, train, optimize, and run computer vision models locally, from raw images to live inference. Open source, optimized for Intel\xAE XPU (CUDA also supported)."
-    open_issues: 135
+    open_issues: 139
     size: 454399
     stargazers_count: 1396
     topics: [automl, computer-vision, deep-learning, geti, image-classification, image-segmentation, incremental-learning, machine-learning, neural-networks-compression, object-detection, openvino, pytorch, quantization, self-supervised-learning, semi-supervised-learning, transfer-learning]
-    updated_at: '2026-12-22T09:56:10Z'
+    updated_at: '2026-12-25T05:49:50Z'
   section: Discovered (OME-Zarr commits)
   stars: 1395
   tags: []
@@ -2556,10 +2563,10 @@ packages:
 - languages: [JavaScript]
   last_commit:
     author: athomann
-    date: '2026-12-23'
-    sha: 927e771704318656671166b41cef66502939f555
+    date: '2026-12-24'
+    sha: 14b2914e941d870af391ece921001a5fb6989b25
     status: SUCCESS
-    url: https://github.com/visgl/loaders.gl/commit/927e771704318656671166b41cef66502939f555
+    url: https://github.com/visgl/loaders.gl/commit/14b2914e941d870af391ece921001a5fb6989b25
   last_release:
     date: '2026-12-18'
     tag_name: v5.0.11
@@ -2570,24 +2577,24 @@ packages:
     created_at: '2018-09-07T20:56:02Z'
     default_branch: master
     description: 'Loaders for big data visualization. Website:'
-    open_issues: 27
-    size: 848066
-    stargazers_count: 866
+    open_issues: 31
+    size: 852307
+    stargazers_count: 867
     topics: [3d-tiles, apache-arrow, apache-parquet, basis, csv, draco, geoarrow, geoparquet, gltf, i3s, javascript, las, loaders, nodejs, obj, ply, streaming, wkb, wkt, workers]
-    updated_at: '2026-12-20T10:16:45Z'
+    updated_at: '2026-12-25T03:21:34Z'
   section: Discovered (OME-Zarr commits)
   stars: 866
   tags: []
   user: visgl
-  weekly_commits_52w_oldest_first: [0, 4, 0, 1, 15, 0, 1, 8, 2, 2, 9, 0, 2, 7, 22, 22, 5, 8, 2, 5, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 23, 34, 45, 38, 264, 30, 11, 39, 28, 53, 84, 55, 29, 60, 43, 96, 63, 66, 46, 51, 20, 2]
+  weekly_commits_52w_oldest_first: [0, 4, 0, 1, 15, 0, 1, 8, 2, 2, 9, 0, 2, 7, 22, 22, 5, 8, 2, 5, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 23, 34, 45, 38, 264, 30, 11, 39, 28, 53, 84, 55, 29, 60, 43, 96, 63, 66, 46, 51, 20, 6]
   workflow_run_status: SUCCESS
 - languages: [Tcl]
   last_commit:
     author: bors
-    date: '2026-12-24'
-    sha: 7c4e6da092f0b29a533b22768390790c39dfd153
+    date: '2026-12-25'
+    sha: e3cfe29fdd27d39701118144c4cc18110f4e7c30
     status: null
-    url: https://github.com/rust-lang/crates.io-index/commit/7c4e6da092f0b29a533b22768390790c39dfd153
+    url: https://github.com/rust-lang/crates.io-index/commit/e3cfe29fdd27d39701118144c4cc18110f4e7c30
   name: crates.io-index
   repo: rust-lang/crates.io-index
   repo_info:
@@ -2595,15 +2602,15 @@ packages:
     default_branch: master
     description: Registry index for crates.io
     open_issues: 2
-    size: 600212
-    stargazers_count: 768
+    size: 663293
+    stargazers_count: 769
     topics: []
-    updated_at: '2026-12-22T12:47:44Z'
+    updated_at: '2026-12-24T06:19:24Z'
   section: Discovered (OME-Zarr commits)
   stars: 766
   tags: []
   user: rust-lang
-  weekly_commits_52w_oldest_first: [14216, 15203, 18383, 16398, 16591, 17034, 18313, 20950, 22331, 23351, 23173, 25820, 25767, 27989, 26814, 28191, 29889, 26620, 28397, 29726, 33772, 33901, 33522, 39958, 37198, 38161, 41297, 42080, 40885, 37051, 35087, 31152, 40803, 31860, 21667, 28639, 44339, 46465, 38346, 36759, 49588, 46419, 47919, 57381, 58985, 65216, 67223, 72330, 80340, 98005, 101229, 66176]
+  weekly_commits_52w_oldest_first: [14216, 15203, 18383, 16398, 16591, 17034, 18313, 20950, 22331, 23351, 23173, 25820, 25767, 27989, 26814, 28191, 29889, 26620, 28397, 29726, 33772, 33901, 33522, 39958, 37198, 38161, 41297, 42080, 40885, 37051, 35087, 31152, 40803, 31860, 21667, 28639, 44339, 46465, 38346, 36759, 49588, 46419, 47919, 57381, 58985, 65216, 67223, 72330, 80340, 98005, 101229, 84424]
   workflow_run_status: NO_WORKFLOWS
 - languages: [Python]
   last_commit:
@@ -2624,9 +2631,9 @@ packages:
     description: 'Toolkit for large-scale whole-slide image processing. '
     open_issues: 22
     size: 3812
-    stargazers_count: 678
+    stargazers_count: 679
     topics: [deep-learning, foundation-model, foundation-models-for-pathology, histology, pathology, whole-slide-image]
-    updated_at: '2026-12-24T01:58:36Z'
+    updated_at: '2026-12-24T10:57:28Z'
   section: Other tools (to curate)
   stars: 676
   tags: []
@@ -2680,9 +2687,9 @@ packages:
     description: 'Medical image viewer. This repository is the legacy beta API. See mono repo for modern API '
     open_issues: 0
     size: 665256
-    stargazers_count: 511
+    stargazers_count: 510
     topics: [image, nifti, niivue, viewer, web, webgl2]
-    updated_at: '2026-12-19T12:33:30Z'
+    updated_at: '2026-12-25T03:49:58Z'
   section: Discovered (OME-Zarr commits)
   stars: 511
   tags: []
@@ -2708,9 +2715,9 @@ packages:
     description: A general, evolvable, and distributed agent framework & harness for data science.
     open_issues: 33
     size: 395209
-    stargazers_count: 500
+    stargazers_count: 501
     topics: [agent, ai, ai-agents, bioclaw, bioinformatics, biology, claw, data-science, harness, harness-engineering, llm, llm-evolution, pantheonclaw, pantheonos, singlecell, spatial-transcriptomics]
-    updated_at: '2026-12-17T18:23:22Z'
+    updated_at: '2026-12-24T10:26:36Z'
   section: Discovered (OME-Zarr commits)
   stars: 500
   tags: []
@@ -2721,9 +2728,9 @@ packages:
   last_commit:
     author: davidjurgens
     date: '2026-12-24'
-    sha: 61d514a81a0c3479cd2b13ac45f3deb0811fe40b
+    sha: 9fa43adb18554834fc5a9f4c43a900f0ca3c9d2c
     status: SUCCESS
-    url: https://github.com/davidjurgens/potato/commit/61d514a81a0c3479cd2b13ac45f3deb0811fe40b
+    url: https://github.com/davidjurgens/potato/commit/9fa43adb18554834fc5a9f4c43a900f0ca3c9d2c
   last_release:
     date: '2026-12-21'
     tag_name: v2.16.5
@@ -2735,15 +2742,15 @@ packages:
     default_branch: master
     description: 'potato: the portable annotation tool'
     open_issues: 5
-    size: 134163
-    stargazers_count: 460
+    size: 138007
+    stargazers_count: 461
     topics: [agentic-ai, agentic-workflow, agents, annotation, annotation-tool, audio, data-labeling, image, labeling-tool, nlp, speech, vision]
-    updated_at: '2026-12-23T19:58:39Z'
+    updated_at: '2026-12-24T17:04:14Z'
   section: Discovered (OME-Zarr commits)
   stars: 458
   tags: []
   user: davidjurgens
-  weekly_commits_52w_oldest_first: [0, 3, 49, 29, 31, 31, 13, 14, 13, 18, 30, 24, 25, 8, 16, 13, 20, 0, 2, 3, 19, 19, 17, 12, 13, 45, 6, 16, 20, 4, 19, 3, 6, 14, 38, 53, 34, 8, 12, 4, 19, 21, 40, 27, 17, 21, 12, 7, 48, 75, 39, 32]
+  weekly_commits_52w_oldest_first: [0, 3, 49, 29, 31, 31, 13, 14, 13, 18, 30, 24, 25, 8, 16, 13, 20, 0, 2, 3, 19, 19, 17, 12, 13, 45, 6, 16, 20, 4, 19, 3, 6, 14, 38, 53, 34, 8, 12, 4, 19, 21, 40, 27, 17, 21, 12, 7, 48, 75, 39, 33]
   workflow_run_status: SUCCESS
 - languages: [Python]
   last_commit:
@@ -2762,11 +2769,11 @@ packages:
     created_at: '2012-05-08T15:59:36Z'
     default_branch: main
     description: ilastik-shell, applets, and workflows to string them together.
-    open_issues: 568
+    open_issues: 569
     size: 145656
-    stargazers_count: 426
+    stargazers_count: 427
     topics: [ilastik, machine-learning, python, qt]
-    updated_at: '2026-12-22T12:34:21Z'
+    updated_at: '2026-12-24T09:27:41Z'
   section: Integrative workflows
   stars: 424
   tags: []
@@ -2790,7 +2797,7 @@ packages:
     created_at: '2022-04-30T19:41:52Z'
     default_branch: main
     description: An open and interoperable data framework for spatial omics data
-    open_issues: 361
+    open_issues: 363
     size: 4230
     stargazers_count: 414
     topics: [scverse, spatial, spatial-analysis, spatial-data]
@@ -2828,7 +2835,7 @@ packages:
   tags: []
   user: bids-standard
   weekly_commits_52w_oldest_first: [2, 2, 18, 17, 6, 10, 0, 9, 0, 0, 1, 0, 15, 5, 4, 5, 4, 0, 4, 2, 2, 0, 4, 0, 2, 1, 5, 2, 8, 9, 1, 1, 3, 7, 1, 1, 0, 1, 6, 7, 0, 2, 1, 0, 3, 0, 0, 0, 0, 0, 0, 1]
-  workflow_run_status: FAILURE
+  workflow_run_status: SUCCESS
 - languages: [JavaScript]
   last_commit:
     author: github-actions[bot]
@@ -3092,9 +3099,9 @@ packages:
     description: 'PyTorch Connectomics: segmentation toolbox for EM connectomics'
     open_issues: 0
     size: 54984
-    stargazers_count: 202
+    stargazers_count: 203
     topics: [biomedical-image-processing, computer-vision, connectomics, deep-learning, microscopy, neuroscience, pytorch, segmentation]
-    updated_at: '2026-12-20T20:33:00Z'
+    updated_at: '2026-12-24T08:45:25Z'
   section: Discovered (OME-Zarr commits)
   stars: 202
   tags: []
@@ -3114,7 +3121,7 @@ packages:
     created_at: '2014-09-13T11:18:49Z'
     default_branch: main
     description: Tool Shed repositories maintained by the Intergalactic Utilities Commission
-    open_issues: 755
+    open_issues: 757
     size: 1889904
     stargazers_count: 203
     topics: [iuc, tools, toolshed, usegalaxy, wrappers]
@@ -3168,9 +3175,9 @@ packages:
     description: A Python interface to access neuroanatomical atlases
     open_issues: 342
     size: 1971
-    stargazers_count: 195
+    stargazers_count: 196
     topics: [atlases, brain, microscopy, neuroscience, python, registration, visualisation]
-    updated_at: '2026-12-23T14:15:22Z'
+    updated_at: '2026-12-24T18:42:44Z'
   section: Discovered (OME-Zarr commits)
   stars: 193
   tags: []
@@ -3555,7 +3562,7 @@ packages:
     default_branch: main
     description: Single-cell spatial omics analysis that makes you happy!
     open_issues: 43
-    size: 1050926
+    size: 1050965
     stargazers_count: 89
     topics: [analysis-framework, bioinformatics, hpc, machine-learning, microscopy, spatial, spatial-omics, spatialdata]
     updated_at: '2026-12-06T13:04:37Z'
@@ -3568,10 +3575,10 @@ packages:
 - languages: [Astro, JavaScript]
   last_commit:
     author: biocontainers-automerge-bot[bot]
-    date: '2026-12-24'
-    sha: e8174e7c52fd36b4e47ff92cecca06c686f7054e
+    date: '2026-12-25'
+    sha: 3c0c4ca9bfd2498a8cdfe9a1db61a01c09a9af99
     status: SUCCESS
-    url: https://github.com/BioContainers/multi-package-containers/commit/e8174e7c52fd36b4e47ff92cecca06c686f7054e
+    url: https://github.com/BioContainers/multi-package-containers/commit/3c0c4ca9bfd2498a8cdfe9a1db61a01c09a9af99
   name: multi-package-containers
   repo: biocontainers/multi-package-containers
   repo_info:
@@ -3579,7 +3586,7 @@ packages:
     default_branch: master
     description: Testing building mulled containers for multi-requirement tools.
     open_issues: 132
-    size: 13121
+    size: 12604
     stargazers_count: 88
     topics: [containers, docker]
     updated_at: '2026-11-11T18:22:24Z'
@@ -3587,7 +3594,7 @@ packages:
   stars: 88
   tags: []
   user: biocontainers
-  weekly_commits_52w_oldest_first: [2, 8, 5, 8, 7, 8, 3, 14, 4, 6, 19, 19, 18, 3, 3, 12, 4, 6, 12, 10, 6, 8, 6, 9, 12, 8, 12, 6, 7, 9, 5, 27, 12, 13, 12, 14, 11, 22, 11, 4, 12, 17, 20, 19, 11, 33, 14, 27, 23, 25, 47, 6]
+  weekly_commits_52w_oldest_first: [2, 8, 5, 8, 7, 8, 3, 14, 4, 6, 19, 19, 18, 3, 3, 12, 4, 6, 12, 10, 6, 8, 6, 9, 12, 8, 12, 6, 7, 9, 5, 27, 12, 13, 12, 14, 11, 22, 11, 4, 12, 17, 20, 19, 11, 33, 14, 27, 23, 25, 47, 11]
   workflow_run_status: FAILURE
 - languages: [Jupyter Notebook]
   last_commit:
@@ -3731,11 +3738,11 @@ packages:
   workflow_run_status: SUCCESS
 - languages: [Rust, Python]
   last_commit:
-    author: d33bs
-    date: '2026-12-06'
-    sha: 425160886bb513094e3e37b91de5a1cf9b4104ca
+    author: DonvanGrobler
+    date: '2026-12-24'
+    sha: f1436aaa443d2c09d3353aead7a8f38d0b078be8
     status: SUCCESS
-    url: https://github.com/xqlsystems/duckdb-zarr/commit/425160886bb513094e3e37b91de5a1cf9b4104ca
+    url: https://github.com/xqlsystems/duckdb-zarr/commit/f1436aaa443d2c09d3353aead7a8f38d0b078be8
   last_release:
     date: '2026-11-08'
     tag_name: v0.2.2
@@ -3746,8 +3753,8 @@ packages:
     created_at: '2026-05-04T03:14:18Z'
     default_branch: main
     description: Query Zarr stores with SQL directly from DuckDB
-    open_issues: 28
-    size: 2773
+    open_issues: 27
+    size: 2798
     stargazers_count: 73
     topics: [duckdb, sql, xarray, zarr]
     updated_at: '2026-12-14T12:33:31Z'
@@ -3755,7 +3762,7 @@ packages:
   stars: 73
   tags: []
   user: xqlsystems
-  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14, 3, 1, 0, 0, 0, 1, 1, 2, 3, 1, 0, 2, 4, 0, 2, 0, 0, 0, 2, 0, 0, 3, 1, 4, 1, 3, 1, 0, 1, 0, 1, 0, 0]
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14, 3, 1, 0, 0, 0, 1, 1, 2, 3, 1, 0, 2, 4, 0, 2, 0, 0, 0, 2, 0, 0, 3, 1, 4, 1, 3, 1, 0, 1, 0, 1, 0, 1]
   workflow_run_status: SUCCESS
 - languages: [Python]
   last_commit:
@@ -3899,23 +3906,23 @@ packages:
   workflow_run_status: FAILURE
 - languages: [JavaScript]
   last_commit:
-    author: github-actions[bot]
-    date: '2026-12-24'
-    sha: f7226ff33eae392265533596f6180b4538b3783a
-    status: SUCCESS
-    url: https://github.com/neurodesk/webapps/commit/f7226ff33eae392265533596f6180b4538b3783a
+    author: stebo85
+    date: '2026-12-25'
+    sha: d783885f8ab42571a9b77b51ba99d2929e42a3f4
+    status: PENDING
+    url: https://github.com/neurodesk/webapps/commit/d783885f8ab42571a9b77b51ba99d2929e42a3f4
   last_release:
-    date: '2026-12-24'
-    tag_name: webapps-v0.49.20261224
-    url: https://github.com/neurodesk/webapps/releases/tag/webapps-v0.49.20261224
+    date: '2026-12-25'
+    tag_name: preclinical-webapps-v0.49.20261225
+    url: https://github.com/neurodesk/webapps/releases/tag/preclinical-webapps-v0.49.20261225
   name: webapps
   repo: neurodesk/webapps
   repo_info:
     created_at: '2026-05-02T05:36:43Z'
     default_branch: main
     description: null
-    open_issues: 10
-    size: 145854
+    open_issues: 15
+    size: 147461
     stargazers_count: 60
     topics: []
     updated_at: '2026-12-20T18:29:38Z'
@@ -3923,8 +3930,8 @@ packages:
   stars: 60
   tags: []
   user: neurodesk
-  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 0, 27, 14, 25, 7, 12, 22, 88, 81, 33, 189, 218, 398, 586, 190, 225, 544, 140, 98, 33, 47, 172, 157]
-  workflow_run_status: FAILURE
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 0, 27, 14, 25, 7, 12, 22, 88, 81, 33, 189, 218, 398, 586, 190, 225, 544, 140, 98, 33, 47, 172, 192]
+  workflow_run_status: PENDING
 - languages: [Jupyter Notebook]
   last_commit:
     author: hjmjohnson
@@ -4039,23 +4046,23 @@ packages:
   workflow_run_status: SUCCESS
 - languages: [JavaScript]
   last_commit:
-    author: niivue-vscode-release[bot]
-    date: '2026-12-23'
-    sha: 7069fe67460a5b3c29f09c55e661211aba7557d4
+    author: korbinian90
+    date: '2026-12-25'
+    sha: 407fa0c9c08c7e94f92e6529d79d38be7014c11f
     status: SUCCESS
-    url: https://github.com/niivue/niivue-vscode/commit/7069fe67460a5b3c29f09c55e661211aba7557d4
+    url: https://github.com/niivue/niivue-vscode/commit/407fa0c9c08c7e94f92e6529d79d38be7014c11f
   last_release:
-    date: '2026-12-23'
-    tag_name: '@niivue/tauri@0.4.0'
-    url: https://github.com/niivue/niivue-vscode/releases/tag/%40niivue/tauri%400.4.0
+    date: '2026-12-25'
+    tag_name: '@niivue/tauri@0.4.1'
+    url: https://github.com/niivue/niivue-vscode/releases/tag/%40niivue/tauri%400.4.1
   name: niivue-vscode
   repo: niivue/niivue-vscode
   repo_info:
     created_at: '2023-08-07T04:51:27Z'
     default_branch: main
     description: NiiVue extension for vscode + standalone web app
-    open_issues: 83
-    size: 175363
+    open_issues: 85
+    size: 199501
     stargazers_count: 52
     topics: []
     updated_at: '2026-12-10T15:37:49Z'
@@ -4063,8 +4070,8 @@ packages:
   stars: 52
   tags: []
   user: niivue
-  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 4, 24, 0, 2, 1, 1, 4, 3, 3, 0, 0, 1, 0, 0, 0, 4, 27, 8, 9, 4, 13, 2, 0, 0, 0, 0, 1, 0, 0, 12, 5, 4, 3, 43, 0, 34, 0, 0, 0, 0, 8, 0, 5, 0, 7, 1, 9, 3]
-  workflow_run_status: FAILURE
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 4, 24, 0, 2, 1, 1, 4, 3, 3, 0, 0, 1, 0, 0, 0, 4, 27, 8, 9, 4, 13, 2, 0, 0, 0, 0, 1, 0, 0, 12, 5, 4, 3, 43, 0, 34, 0, 0, 0, 0, 8, 0, 5, 0, 7, 1, 9, 15]
+  workflow_run_status: SUCCESS
 - languages: [Jupyter Notebook]
   last_commit:
     author: GeertvanGeest
@@ -4275,62 +4282,63 @@ packages:
   stars: 48
   tags: []
   user: mictott
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 42, 24, 43, 35, 20, 27, 9, 0, 0, 0, 0, 0]
   workflow_run_status: SUCCESS
 - languages: [JavaScript]
   last_commit:
     author: a-r-d
     date: '2026-12-24'
-    sha: 6ef5e195d7bf05cb58cdc71394b527b0395ae093
+    sha: aa1079d8cb6903e1075d7454a9f29bf5c681c1e1
     status: SUCCESS
-    url: https://github.com/PureJsImage/PureJsImage/commit/6ef5e195d7bf05cb58cdc71394b527b0395ae093
+    url: https://github.com/PureJsImage/PureJsImage/commit/aa1079d8cb6903e1075d7454a9f29bf5c681c1e1
   last_release:
-    date: '2026-12-22'
-    tag_name: v0.29.0
-    url: https://github.com/PureJsImage/PureJsImage/releases/tag/v0.29.0
+    date: '2026-12-24'
+    tag_name: v0.30.0
+    url: https://github.com/PureJsImage/PureJsImage/releases/tag/v0.30.0
   name: purejsimage
   repo: purejsimage/purejsimage
   repo_info:
     created_at: '2026-08-06T22:02:57Z'
     default_branch: main
     description: Low-memory JavaScript image processing for Node.js, browsers and AWS Lambda. Resize photos and read scientific images with zero-dependency TypeScript codecs.
-    open_issues: 2
-    size: 155083
-    stargazers_count: 48
+    open_issues: 4
+    size: 158472
+    stargazers_count: 49
     topics: [avif, aws-lambda, browser, geotiff, image-codec, image-compression, image-conversion, image-processing, image-resize, javascript, jpeg, jpeg-xl, nodejs, png, scientific-imaging, serverless, tiff, typescript, webp, zero-dependency]
-    updated_at: '2026-12-23T19:41:05Z'
+    updated_at: '2026-12-24T16:51:06Z'
   section: Discovered (OME-Zarr commits)
   stars: 47
   tags: []
   user: purejsimage
-  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 80, 176, 103, 16, 73, 7, 20, 34, 23, 32, 46, 0, 0, 3, 0, 3, 55, 6, 36, 388, 1364]
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 80, 176, 103, 16, 73, 7, 20, 34, 23, 32, 46, 0, 0, 3, 0, 3, 55, 6, 36, 388, 1383]
   workflow_run_status: FAILURE
 - languages: [JavaScript]
   last_commit:
     author: a-r-d
     date: '2026-12-24'
-    sha: 6ef5e195d7bf05cb58cdc71394b527b0395ae093
+    sha: aa1079d8cb6903e1075d7454a9f29bf5c681c1e1
     status: SUCCESS
-    url: https://github.com/PureJsImage/PureJsImage/commit/6ef5e195d7bf05cb58cdc71394b527b0395ae093
+    url: https://github.com/PureJsImage/PureJsImage/commit/aa1079d8cb6903e1075d7454a9f29bf5c681c1e1
   last_release:
-    date: '2026-12-22'
-    tag_name: v0.29.0
-    url: https://github.com/PureJsImage/PureJsImage/releases/tag/v0.29.0
+    date: '2026-12-24'
+    tag_name: v0.30.0
+    url: https://github.com/PureJsImage/PureJsImage/releases/tag/v0.30.0
   name: purejsimage
   repo: a-r-d/purejsimage
   repo_info:
     created_at: '2026-08-06T22:02:57Z'
     default_branch: main
     description: Low-memory JavaScript image processing for Node.js, browsers and AWS Lambda. Resize photos and read scientific images with zero-dependency TypeScript codecs.
-    open_issues: 2
-    size: 155083
-    stargazers_count: 48
+    open_issues: 4
+    size: 158472
+    stargazers_count: 49
     topics: [avif, aws-lambda, browser, geotiff, image-codec, image-compression, image-conversion, image-processing, image-resize, javascript, jpeg, jpeg-xl, nodejs, png, scientific-imaging, serverless, tiff, typescript, webp, zero-dependency]
-    updated_at: '2026-12-23T19:41:05Z'
+    updated_at: '2026-12-24T16:51:06Z'
   section: Discovered (OME-Zarr commits)
   stars: 47
   tags: []
   user: a-r-d
-  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 80, 176, 103, 16, 73, 7, 20, 34, 23, 32, 46, 0, 0, 3, 0, 3, 55, 6, 36, 388, 1364]
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 80, 176, 103, 16, 73, 7, 20, 34, 23, 32, 46, 0, 0, 3, 0, 3, 55, 6, 36, 388, 1383]
   workflow_run_status: FAILURE
 - languages: [Java]
   last_commit:
@@ -4377,8 +4385,8 @@ packages:
     created_at: '2021-07-21T15:00:50Z'
     default_branch: main
     description: Multi-Dimensional Visualization (MDV) is an open-source toolkit for analyzing and visualizing spatial and molecular datasets. Code licensed under GPL-3.0; example spatial data under CC0 1.0.
-    open_issues: 105
-    size: 416787
+    open_issues: 109
+    size: 416895
     stargazers_count: 45
     topics: []
     updated_at: '2026-12-10T16:55:05Z'
@@ -4471,18 +4479,18 @@ packages:
 - languages: [Python]
   last_commit:
     author: neurocontainers-release[bot]
-    date: '2026-12-24'
-    sha: 9a9ae532fcf2ad3d82289652e1d91056b4b81053
-    status: SUCCESS
-    url: https://github.com/neurodesk/neurocontainers/commit/9a9ae532fcf2ad3d82289652e1d91056b4b81053
+    date: '2026-12-25'
+    sha: 83b1fd345698328060abf5e500ed640499c20d22
+    status: PENDING
+    url: https://github.com/neurodesk/neurocontainers/commit/83b1fd345698328060abf5e500ed640499c20d22
   name: neurocontainers
   repo: neurodesk/neurocontainers
   repo_info:
     created_at: '2020-06-17T11:59:05Z'
     default_branch: main
     description: The containers can be used in combination with our transparent singularity or neurocommand tool, that wrap the executables inside a container to make them easily available for pipelines
-    open_issues: 24
-    size: 43026
+    open_issues: 25
+    size: 43485
     stargazers_count: 42
     topics: []
     updated_at: '2026-11-23T23:35:27Z'
@@ -4490,8 +4498,8 @@ packages:
   stars: 42
   tags: []
   user: neurodesk
-  weekly_commits_52w_oldest_first: [0, 9, 14, 25, 17, 14, 34, 46, 52, 33, 21, 28, 14, 22, 18, 43, 19, 47, 65, 193, 86, 62, 143, 57, 16, 18, 71, 23, 27, 48, 60, 46, 24, 142, 33, 65, 81, 94, 39, 125, 175, 346, 129, 64, 96, 72, 55, 120, 68, 84, 130, 129]
-  workflow_run_status: SUCCESS
+  weekly_commits_52w_oldest_first: [0, 9, 14, 25, 17, 14, 34, 46, 52, 33, 21, 28, 14, 22, 18, 43, 19, 47, 65, 193, 86, 62, 143, 57, 16, 18, 71, 23, 27, 48, 60, 46, 24, 142, 33, 65, 81, 94, 39, 125, 175, 346, 129, 64, 96, 72, 55, 120, 68, 84, 130, 171]
+  workflow_run_status: PENDING
 - languages: [Python]
   last_commit:
     author: kevin-m-dean
@@ -4578,23 +4586,23 @@ packages:
   workflow_run_status: SUCCESS
 - languages: [JavaScript]
   last_commit:
-    author: github-actions[bot]
-    date: '2026-12-23'
-    sha: a03f907c443223180f42bfa08ad0964ee4a42924
-    status: FAILURE
-    url: https://github.com/niivue/mono/commit/a03f907c443223180f42bfa08ad0964ee4a42924
+    author: neurolabusc
+    date: '2026-12-24'
+    sha: 0c2962e7825bfa7fdb42a39e4e10ca7ead0511a4
+    status: SUCCESS
+    url: https://github.com/niivue/mono/commit/0c2962e7825bfa7fdb42a39e4e10ca7ead0511a4
   last_release:
-    date: '2026-12-23'
-    tag_name: uikit@1.0.0-rc.260
-    url: https://github.com/niivue/mono/releases/tag/uikit%401.0.0-rc.260
+    date: '2026-12-24'
+    tag_name: uikit@1.0.0-rc.264
+    url: https://github.com/niivue/mono/releases/tag/uikit%401.0.0-rc.264
   name: mono
   repo: niivue/mono
   repo_info:
     created_at: '2026-04-20T16:24:54Z'
     default_branch: main
     description: The niivue mono repo
-    open_issues: 17
-    size: 107444
+    open_issues: 9
+    size: 108229
     stargazers_count: 38
     topics: []
     updated_at: '2026-12-18T12:28:23Z'
@@ -4602,8 +4610,8 @@ packages:
   stars: 38
   tags: []
   user: niivue
-  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 54, 78, 17, 46, 43, 2, 51, 50, 28, 15, 65, 78, 49, 55, 56, 48, 46, 29, 51, 33, 13, 34, 49, 28, 91, 49, 70, 213, 437, 744, 442, 176, 234, 349, 168, 65]
-  workflow_run_status: FAILURE
+  weekly_commits_52w_oldest_first: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 54, 78, 17, 46, 43, 2, 51, 50, 28, 15, 65, 78, 49, 55, 56, 48, 46, 29, 51, 33, 13, 34, 49, 28, 91, 49, 70, 213, 437, 744, 442, 176, 234, 349, 168, 90]
+  workflow_run_status: SUCCESS
 - languages: [Python]
   last_commit:
     author: pastewka
@@ -4715,10 +4723,10 @@ packages:
 - languages: [Python]
   last_commit:
     author: hongquanli
-    date: '2026-12-22'
-    sha: b8525d94f473eb6b732af488d79c4ecc36a531fb
+    date: '2026-12-24'
+    sha: 42180507e89e576d943b2a4719da78e5dbd26e94
     status: SUCCESS
-    url: https://github.com/Cephla-Lab/Squid/commit/b8525d94f473eb6b732af488d79c4ecc36a531fb
+    url: https://github.com/Cephla-Lab/Squid/commit/42180507e89e576d943b2a4719da78e5dbd26e94
   last_release:
     date: '2026-12-16'
     tag_name: firmware-v1.9
@@ -4729,8 +4737,8 @@ packages:
     created_at: '2024-10-21T11:10:05Z'
     default_branch: master
     description: null
-    open_issues: 195
-    size: 425025
+    open_issues: 212
+    size: 425619
     stargazers_count: 35
     topics: []
     updated_at: '2026-12-07T00:40:59Z'
@@ -4738,7 +4746,7 @@ packages:
   stars: 35
   tags: []
   user: cephla-lab
-  weekly_commits_52w_oldest_first: [19, 17, 22, 17, 11, 6, 1, 0, 6, 5, 3, 2, 2, 2, 0, 0, 0, 4, 5, 1, 8, 2, 2, 2, 5, 1, 6, 4, 1, 2, 5, 0, 4, 3, 2, 3, 2, 2, 9, 6, 5, 2, 31, 18, 19, 13, 6, 0, 19, 14, 3, 6]
+  weekly_commits_52w_oldest_first: [19, 17, 22, 17, 11, 6, 1, 0, 6, 5, 3, 2, 2, 2, 0, 0, 0, 4, 5, 1, 8, 2, 2, 2, 5, 1, 6, 4, 1, 2, 5, 0, 4, 3, 2, 3, 2, 2, 9, 6, 5, 2, 31, 18, 19, 13, 6, 0, 19, 14, 3, 9]
   workflow_run_status: SUCCESS
 - languages: [Python]
   last_commit:
@@ -4988,9 +4996,9 @@ packages:
   last_commit:
     author: Demian Vladi
     date: '2026-12-24'
-    sha: 84c480315efa031caa8b72a9ec2add46e838d67d
+    sha: 7c8c858e519be9f82612f78aadcfedf0672f627f
     status: SUCCESS
-    url: https://github.com/PolusAI/nyxus/commit/84c480315efa031caa8b72a9ec2add46e838d67d
+    url: https://github.com/PolusAI/nyxus/commit/7c8c858e519be9f82612f78aadcfedf0672f627f
   last_release:
     date: '2026-12-21'
     tag_name: v0.13.0
@@ -5001,8 +5009,8 @@ packages:
     created_at: '2021-09-15T14:28:01Z'
     default_branch: main
     description: A fully scalable robust  image feature extraction library.
-    open_issues: 24
-    size: 36409
+    open_issues: 23
+    size: 36964
     stargazers_count: 32
     topics: []
     updated_at: '2026-12-13T01:31:49Z'
@@ -5010,7 +5018,7 @@ packages:
   stars: 32
   tags: []
   user: polusai
-  weekly_commits_52w_oldest_first: [0, 1, 2, 0, 3, 1, 5, 0, 0, 0, 0, 0, 1, 0, 0, 0, 3, 1, 5, 3, 0, 0, 3, 0, 2, 8, 18, 16, 66, 14, 0, 22, 39, 64, 86, 27, 19, 9, 10, 28, 19, 37, 8, 10, 11, 17, 13, 2, 18, 9, 19, 10]
+  weekly_commits_52w_oldest_first: [0, 1, 2, 0, 3, 1, 5, 0, 0, 0, 0, 0, 1, 0, 0, 0, 3, 1, 5, 3, 0, 0, 3, 0, 2, 8, 18, 16, 66, 14, 0, 22, 39, 64, 86, 27, 19, 9, 10, 28, 19, 37, 8, 10, 11, 17, 13, 2, 18, 9, 19, 14]
   workflow_run_status: SUCCESS
 - languages: [Rust]
   last_commit:
@@ -5031,9 +5039,9 @@ packages:
     description: Plotting, unified.
     open_issues: 67
     size: 34452
-    stargazers_count: 33
+    stargazers_count: 34
     topics: [hidivelab]
-    updated_at: '2026-12-23T09:04:00Z'
+    updated_at: '2026-12-24T14:54:33Z'
   section: Discovered (OME-Zarr commits)
   stars: 32
   tags: []
